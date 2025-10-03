@@ -132,11 +132,21 @@ const Home = () => {
 
   return (
     <div className="flex flex-col items-center justify-center h-full bg-gray-50 p-6">
-      <h1 className="text-2xl font-bold mb-4">
+      <h1 className={`text-2xl font-bold ${isFirstTime ? "mb-2" : "-mb-4"}`}>
         {isFirstTime ? "Set Your Password" : "Welcome"}
       </h1>
-      <p className="mb-4">
-        {isFirstTime ? "Enter a new password to secure your data" : ""}
+      <p className="mb-4 text-center">
+        <span className="text-black">
+          {" "}
+          {isFirstTime ? "First Time You Have To Set Password" : ""}
+        </span>
+        <br />
+        <span className="text-red-500 ">
+          {" "}
+          {isFirstTime
+            ? "Please Remember The Password You Wont Able To Reset It :)"
+            : ""}
+        </span>
       </p>
 
       <form className="w-full max-w-xs flex flex-col" onSubmit={handleSubmit}>

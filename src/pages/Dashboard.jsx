@@ -36,7 +36,7 @@ const Dashboard = () => {
       <h1 className="text-xl font-bold mb-4">Locked Websites</h1>
 
       {websites.length === 0 ? (
-        <p className="text-gray-500">No websites locked yet.</p>
+        <p className="text-gray-500 mx-auto mt-43 text-2xl">No websites locked yet.</p>
       ) : (
         <ul className="space-y-2 overflow-auto flex-1">
           {websites.map((site, idx) => (
