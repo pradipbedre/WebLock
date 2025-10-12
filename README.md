@@ -37,6 +37,7 @@ Perfect for keeping your personal or work-related sites private — even on shar
 
 ## 📂 Folder Structure
 
+```bash
 weblock/
 ├── manifest.json
 ├── background.js
@@ -49,6 +50,7 @@ weblock/
 │ ├── icon48.png
 │ └── icon128.png
 └── README.md
+```
 
 
 ---
@@ -99,7 +101,7 @@ weblock/
 ## 👨‍💻 Author
 
 **Pradip Bedre**  
-Full Stack Developer | Electronics Engineer | Builder of useful things 🚀  
+Full Stack Developer | Software Engineer | Builder of useful things 🚀  
 📧 [pradipbedreofficial@gmail.com]
 
 ---
